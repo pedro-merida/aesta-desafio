@@ -17,11 +17,13 @@
 
 1. Crear y activar un entorno virtual (opcional pero recomendado):
 
-python -m venv .venv
+python -m venv prueba
 
 # Activar en Windows
 
-.\.venv\Scripts\activate
+1. Activar el entorno virtual:
+
+.\prueba\Scripts\activate
 
 2. Instalar dependencias:
 
